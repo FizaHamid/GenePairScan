@@ -54,7 +54,7 @@ GenePairScan runs on Linux and macOS with Python 3. A GPU is used if available, 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/GenePairScan.git
+git clone https://github.com/<FizaHamid>/GenePairScan.git
 cd GenePairScan
 ```
 
