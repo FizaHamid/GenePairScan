@@ -1,4 +1,4 @@
-name: dnabert_env
+name: genepairscan
 channels:
   - bioconda
   - conda-forge
