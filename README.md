@@ -49,12 +49,12 @@ Conventional RNA-seq fusion callers frequently produce high false-positive rates
 
 ## Installation
 
-GenePairScan runs on Linux and macOS with Python 3. A GPU is used if available, but it is not required.
+GenePairScan runs on Linux and macOS with Python 3.
 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<FizaHamid>/GenePairScan.git
+git clone https://github.com/FizaHamid/GenePairScan.git
 cd GenePairScan
 ```
 
