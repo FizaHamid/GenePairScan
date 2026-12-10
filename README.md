@@ -90,8 +90,6 @@ Run the example data with the general/species-specific PlantFuse model:
 ```bash
 python predict_fusion.py example/gene1.fa example/gene2.fa \
     --model GENERAL \
-    --models_dir Models \
-    --bert_path bert_model \
     --out_csv example_predictions.csv
 ```
 
