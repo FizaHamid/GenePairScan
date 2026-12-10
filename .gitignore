@@ -1,6 +1,4 @@
 # large files that are downloaded, not committed
-Models/*
-!Models/README.md
 bert_model/
 hf_cache/
 
