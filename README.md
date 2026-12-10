@@ -75,15 +75,7 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### 3. Get the trained models
-
-The trained models are not stored in the git history because of their size. Download them into `Models/`:
-
-```bash
-bash scripts/download_models.sh
-```
-
-### 4. Get DNABERT-6 (optional)
+### 3. Get DNABERT-6 (optional)
 
 If `--bert_path` points to the Hugging Face name `zhihan1996/DNA_bert_6`, the model is downloaded automatically on the first run. To work offline, download it once into `bert_model/`:
 
