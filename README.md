@@ -226,8 +226,5 @@ and the DNABERT model:
 
 ## Contact
 
-sklab, National Institute of Plant Genome Research (NIPGR), New Delhi.
+SKlab, National Institute of Plant Genome Research (NIPGR), New Delhi.
 Please report problems through the [GitHub issues](../../issues) of this repository.
-# GenePairScan
-# GenePairScan
-# GenePairScan
