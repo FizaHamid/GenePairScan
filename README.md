@@ -27,7 +27,7 @@ GenePairScan is the command-line version of the GenePairScan tool of the [PlantF
 
 ## Overview
 
-Conventional RNA-seq fusion callers frequently produce high false-positive rates and discordant predictions from the same sample, complicating candidate selection. To address this challenge, GenePairScan employs a Siamese neural network with DNABERT-derived sequence embeddings, trained on fusion and non-fusion gene pairs, to capture joint sequence signatures governing fusion formation. It evaluates user-submitted parental sequences to filter out sequencing artifacts and assign fusion-compatibility probability scores, prioritizing reliable fusion events for experimental validation.
+Conventional RNA-seq fusion callers frequently produce high false-positive rates and discordant predictions from the same sample, complicating candidate selection for further investigation. To address this challenge, GenePairScan employs a Siamese neural network with DNABERT-derived sequence embeddings, trained on fusion and non-fusion gene pairs, to capture joint sequence signatures governing fusion formation. It evaluates user-submitted parental sequences to filter out sequencing artifacts and assign fusion-compatibility probability scores, prioritizing reliable fusion events for experimental validation.
 
 **Key features**
 
