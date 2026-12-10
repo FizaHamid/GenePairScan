@@ -210,7 +210,6 @@ GenePairScan/
 | Problem | Fix |
 |---|---|
 | `Gene 1 has N sequences and Gene 2 has M` | Both FASTA files need the same number of records, in matching order |
-| `No such file ... Models/...` | Run `bash scripts/download_models.sh`, or point `--models_dir` to the folder with the models |
 | DNABERT download fails (no internet on the cluster) | Run `scripts/download_dnabert.sh` on a machine with internet and copy `bert_model/` over |
 | Out of memory | Split the input into smaller files; very long genes use the most memory |
 | Slow on CPU | Expected for long genes. A CUDA GPU is used automatically when PyTorch detects one |
@@ -219,7 +218,7 @@ GenePairScan/
 
 If you use GenePairScan, please cite:
 
-> *PlantFuse: a comprehensive resource of fusion genes, transcripts and peptides in plants.* (citation details will be added on publication)
+> *PlantFuse: An Integrated Web Server for Exploring, Characterizing and Predicting Plant Gene Fusions* (citation details will be added on publication)
 
 and the DNABERT model:
 
