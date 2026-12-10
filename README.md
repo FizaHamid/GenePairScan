@@ -85,7 +85,7 @@ bash scripts/download_dnabert.sh
 
 ## Quick start
 
-Run the example data (176 Arabidopsis gene pairs) with the general PlantFuse model:
+Run the example data with the general/species-specific PlantFuse model:
 
 ```bash
 python predict_fusion.py example/gene1.fa example/gene2.fa \
@@ -94,14 +94,6 @@ python predict_fusion.py example/gene1.fa example/gene2.fa \
     --bert_path bert_model \
     --out_csv example_predictions.csv
 ```
-
-Count the pairs predicted as fusion-compatible:
-
-```bash
-cut -d, -f9 example_predictions.csv | grep -c POSITIVE
-```
-
-Compare with the expected result in `example/expected_predictions.csv`.
 
 ## Usage
 
