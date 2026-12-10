@@ -1,0 +1,8 @@
+biopython==1.87
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+torch==2.7.1+cu118
+torchaudio==2.7.1+cu118
+torchvision==0.22.1+cu118
+transformers==5.4.0

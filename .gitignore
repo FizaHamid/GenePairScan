@@ -1,0 +1,14 @@
+# large files that are downloaded, not committed
+Models/*
+!Models/README.md
+bert_model/
+hf_cache/
+
+# results and temporary files
+*_predictions.csv
+predictions.csv
+!example/expected_predictions.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
