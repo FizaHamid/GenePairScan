@@ -2,7 +2,7 @@
 
 **Predicting fusion-compatible plant gene pairs with DNABERT embeddings and a Siamese neural network**
 
-GenePairScan is the command-line version of the GenePairScan tool of the [PlantFuse](http://223.31.159.15/PlantFuse/) database.
+This is the command-line version of the GenePairScan tool of the [PlantFuse](http://db.nipgr.ac.in/PlantFuse/) database.
 
 ![GenePairScan workflow](docs/gps_workflow.png)
 
