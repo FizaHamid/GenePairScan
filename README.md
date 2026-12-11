@@ -190,12 +190,12 @@ GenePairScan/
 ├── environment.yml           conda environment
 ├── requirements.txt          pip requirements
 ├── predict_fusion.py         command-line tool
-├── Models/                   trained models (downloaded, see Installation)
+├── Models/                   trained models
 │   └── README.md
 ├── bert_model/               DNABERT-6 (optional local copy, downloaded)
 ├── example/
-│   ├── gene1.fa              176 example 5′ genes
-│   ├── gene2.fa              176 example 3′ genes
+│   ├── gene1.fa              5′ genes
+│   ├── gene2.fa              3′ genes
 │   └── expected_predictions.csv
 ├── data/
 │   ├── gene1_positive.fa.gz   5′ genes of fusion pairs
