@@ -197,6 +197,11 @@ GenePairScan/
 │   ├── gene1.fa              176 example 5′ genes
 │   ├── gene2.fa              176 example 3′ genes
 │   └── expected_predictions.csv
+├── data/
+│   ├── gene1_positive.fa.gz   5′ genes of fusion pairs
+│   ├── gene2_positive.fa.gz   3' genes of fusion pairs
+│   ├── gene1_negative.fa.gz   5′ genes of fusion pairs
+│   └── gene2_negative.fa.gz   3' genes of fusion pairs
 ├── scripts/
 │   ├── download_models.sh
 │   ├── download_dnabert.sh
